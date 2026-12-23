@@ -9,6 +9,8 @@
 
 **SharpAPI Text Summarizer** condenses long articles, documents, and content into concise summaries. Perfect for content curation, creating executive summaries, and improving content digestibility.
 
+Learn more about the [Summarize Text API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/summarize-text) on SharpAPI.com.
+
 ---
 
 ## 📋 Table of Contents
@@ -149,6 +151,12 @@ API errors throw `SharpApiError` (from `@sharpapi/sharpapi-node-core`) with `sta
 - [@sharpapi/sharpapi-node-translate](https://www.npmjs.com/package/@sharpapi/sharpapi-node-translate)
 - [@sharpapi/sharpapi-node-paraphrase](https://www.npmjs.com/package/@sharpapi/sharpapi-node-paraphrase)
 - [@sharpapi/sharpapi-node-generate-keywords](https://www.npmjs.com/package/@sharpapi/sharpapi-node-generate-keywords)
+
+Related APIs on SharpAPI.com:
+
+- [Paraphrase Text API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/paraphrase-text)
+- [Keywords/Tags Generator API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/keywords-tags-generator)
+- [Advanced Text Translator API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/advanced-text-translator)
 
 ---
 
